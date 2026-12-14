@@ -1,5 +1,5 @@
 {
-  "name": "Dynamic Decision Matrix",
+  "name": "Multi-Criteria Scenario Decision Matrix Expected Value Calculator",
   "description": "A versatile 1D, 2D, and 3D decision matrix tool. Start with a 2D weighted matrix of Worlds and Decisions, add a 'Factors' dimension to explore in 3D, and switch back to a clear, aggregated 2D view for final results.",
   "requestFramePermissions": [],
   "majorCapabilities": []

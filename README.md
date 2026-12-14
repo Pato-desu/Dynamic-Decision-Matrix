@@ -1,4 +1,4 @@
-# Dynamic Decision Matrix
+# Multi-Criteria Scenario Decision Matrix Expected Value Calculator
 
 A small web tool for comparing options under uncertainty, when each option is judged on several factors you weight differently.
 
